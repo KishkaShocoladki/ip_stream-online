@@ -1,0 +1,301 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "email": "admin@example.com",
+      "passwordHash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "username": "user1",
+      "email": "user1@example.com",
+      "passwordHash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "role": "user",
+      "createdAt": "2024-01-02T00:00:00Z"
+    }
+  ],
+  "games": [
+    {
+      "name": "Dragon Age",
+      "genre": "RPG",
+      "description": "Эпическая ролевая игра",
+      "releaseYear": 2009,
+      "cover": "",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "name": "Cyberpunk 2077",
+      "genre": "Action RPG",
+      "description": "Киберпанк-RPG в открытом мире",
+      "releaseYear": 2020,
+      "cover": ""
+    }
+  ],
+  "attributes": [
+    {
+      "id": 1,
+      "name": "Огонь",
+      "type": "Стихия",
+      "color": "#ff4500"
+    },
+    {
+      "id": 2,
+      "name": "Телепатия",
+      "type": "Псионика",
+      "color": "#9b59b6"
+    },
+    {
+      "id": 3,
+      "name": "Невидимость",
+      "type": "Скрытность",
+      "color": "#2ecc71"
+    },
+    {
+      "id": 4,
+      "name": "Броня",
+      "type": "Защита",
+      "color": "#3498db"
+    }
+  ],
+  "characters": [
+    {
+      "id": 1,
+      "name": "Пирокинетик",
+      "description": "Мастер огня",
+      "gameId": 1,
+      "attributeIds": [
+        1,
+        2
+      ],
+      "health": 80,
+      "attack": 95,
+      "defense": 40,
+      "speed": 75,
+      "avatar": "",
+      "userId": 2,
+      "createdAt": "2024-01-10T00:00:00Z"
+    },
+    {
+      "name": "Емельян",
+      "description": "Ты кто вообще такой емае",
+      "gameId": 2,
+      "attributeIds": [
+        1,
+        2
+      ],
+      "health": 0,
+      "attack": 10000,
+      "defense": 1,
+      "speed": 1,
+      "avatar": "https://i.ibb.co/d0pwBhpX/unnamed.png",
+      "userId": 1779554884854,
+      "createdAt": "2026-05-23T16:52:26.868Z",
+      "id": 2
+    },
+    {
+      "name": "123",
+      "description": "123",
+      "gameId": 1,
+      "attributeIds": [
+        1,
+        2,
+        3
+      ],
+      "health": 123,
+      "attack": 123,
+      "defense": 123,
+      "speed": 123,
+      "avatar": "",
+      "userId": 1779557412930,
+      "createdAt": "2026-05-23T17:30:28.579Z",
+      "id": 3
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1,
+      "userId": 2,
+      "itemId": 1,
+      "itemType": "characters"
+    },
+    {
+      "userId": 1779554884854,
+      "itemId": 1,
+      "itemType": "characters",
+      "id": 2
+    },
+    {
+      "userId": 1779556605407,
+      "itemId": 1,
+      "itemType": "albums",
+      "id": 3
+    },
+    {
+      "userId": 1779556605407,
+      "itemId": 2,
+      "itemType": "albums",
+      "id": 4
+    }
+  ],
+  "labels": [
+    {
+      "id": 1,
+      "name": "Universal Music",
+      "country": "США",
+      "founded": 1934,
+      "description": "Крупнейший мировой лейбл"
+    },
+    {
+      "id": 2,
+      "name": "Sony Music",
+      "country": "США",
+      "founded": 1929,
+      "description": "Один из крупнейших лейблов"
+    }
+  ],
+  "albums": [
+    {
+      "id": 1,
+      "name": "Debut Album",
+      "description": "Первый альбом",
+      "labelId": 1,
+      "genre": "Pop",
+      "year": 2023,
+      "cover": "",
+      "userId": 2,
+      "createdAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "name": "емаееееее",
+      "description": "аоаоаооа",
+      "labelId": 1,
+      "genre": "афигетттть",
+      "year": 1002,
+      "cover": "",
+      "userId": 1779555868526,
+      "createdAt": "2026-05-23T17:05:20.636Z",
+      "id": 2
+    },
+    {
+      "name": "емаееееееееееееееееее",
+      "description": "я плачу",
+      "labelId": 1,
+      "genre": "треш",
+      "year": 1990,
+      "cover": "",
+      "userId": 1779556605407,
+      "createdAt": "2026-05-23T17:28:40.652Z",
+      "id": 3
+    }
+  ],
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Track 1",
+      "duration": "3:45",
+      "albumId": 1,
+      "trackNumber": 1,
+      "artistId": null
+    },
+    {
+      "id": 2,
+      "name": "Track 2",
+      "duration": "4:12",
+      "albumId": 1,
+      "trackNumber": 2,
+      "artistId": null
+    },
+    {
+      "name": "треш трешатина трешанка",
+      "duration": "3:00",
+      "albumId": 3,
+      "trackNumber": 1,
+      "userId": 1779556605407,
+      "artistId": 1779556605407,
+      "id": 3
+    }
+  ],
+  "artists": [
+    {
+      "id": 1,
+      "name": "The Example Band",
+      "genre": "Rock",
+      "country": "UK",
+      "bio": "Известная рок-группа",
+      "avatar": ""
+    }
+  ],
+  "playlists": [
+    {
+      "id": 1,
+      "name": "My Favorites",
+      "description": "Любимые треки",
+      "trackIds": [
+        1,
+        2
+      ],
+      "isPublic": true,
+      "cover": "",
+      "userId": 2,
+      "createdAt": "2024-01-20T00:00:00Z"
+    },
+    {
+      "name": "уф весело",
+      "description": "1",
+      "trackIds": [
+        1,
+        2,
+        3
+      ],
+      "isPublic": true,
+      "cover": "",
+      "userId": 1779557496790,
+      "createdAt": "2026-05-23T17:33:54.755Z",
+      "id": 2
+    }
+  ],
+  "series": [
+    {
+      "id": 1,
+      "name": "Breaking Bad",
+      "description": "Химик становится наркобароном",
+      "genre": "Drama",
+      "year": 2008,
+      "country": "США",
+      "cover": "",
+      "rating": 9.5
+    }
+  ],
+  "seasons": [
+    {
+      "id": 1,
+      "name": "Сезон 1",
+      "seriesId": 1,
+      "number": 1,
+      "year": 2008,
+      "description": "Начало истории Уолтера Уайта"
+    }
+  ],
+  "episodes": [
+    {
+      "id": 1,
+      "name": "Пилот",
+      "seasonId": 1,
+      "number": 1,
+      "duration": "58 мин",
+      "description": "Знакомство с Уолтером Уайтом"
+    },
+    {
+      "id": 2,
+      "name": "Кот в мешке",
+      "seasonId": 1,
+      "number": 2,
+      "duration": "48 мин",
+      "description": "Первые последствия"
+    }
+  ]
+}
